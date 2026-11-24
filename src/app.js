@@ -1,11 +1,9 @@
 import express from 'express';
 import cors from 'cors';
 
-
 const app = express();
 app.use(cors());
 app.use(express.json());
-
 
 const lugares = {
     'Miami':{
@@ -80,3 +78,41 @@ const lugares = {
 
 
 }
+
+ const rutas = {
+    'RutaMiami':{
+        RutaHisotrica: 'Little Havana, Freedom Tower y Miami History Museum.',
+        RutaCultural: 'Wynwood Walls, Pérez Art Museum y Design District.',
+        RutaNatural: 'Everglades National Park, Crandon Park y Fairchild Tropical Botanic Garden.',
+        RutaGastronomica: 'Calle Ocho, Little Havana y Bayside Marketplace.',
+        RutaComercial: 'Lincoln Road, Dolphin Mall y Brickell City Centre.'
+    },
+     'RutaRoma':{
+        RutaHisotrica: 'Coliseo, Foro Romano y Monte Palatino.',
+         RutaCultural: 'Museos Vaticanos, Capilla Sixtina y Basílica de San Pedro.',
+         RutaNatural: 'Museos Vaticanos, Capilla Sixtina y Basílica de San Pedro.',
+         RutaGastronomica: 'Trastevere, Campo de Fiori y sus tradicionales restaurantes italianos.',
+         RutaComercial: 'Via del Corso, Via Condotti y Galleria Alberto Sordi.'
+     },
+     'RutaLondres':{
+        RutaHisotrica: 'Big Ben, Abadía de Westminster y Buckingham Palace.',
+         RutaCultural: 'British Museum, National Gallery y Tate Modern.',
+         RutaNatural: 'Hyde Park, Regents Park y St. James Park.',
+         RutaGastronomica: 'Borough Market, Camden Market y Covent Garden',
+         RutaComercial: 'Oxford Street, Regent Street y Carnaby Street.'
+     },
+     'RutaEstocolmo':{
+        RutaHisotrica: 'Gamla Stan, Palacio Real y Catedral de Estocolmo.',
+         RutaCultural: 'Museo Vasa, Museo ABBA y Museo Nórdico.',
+         RutaNatural: 'Isla Djurgården, Parque Hagaparken y archipiélago de Estocolmo.',
+         RutaGastronomica: 'Östermalms Saluhall, Gamla Stan y sus restaurantes tradicionales suecos.',
+         RutaComercial: 'Drottninggatan, Biblioteksgatan y centro comercial Gallerian.'
+     },
+    'RutaMadrid':{
+        RutaHisotrica:'Puerta del Sol, Plaza Mayor, Palacio Real y Catedral de la Almudena.',
+        RutaCultural:'Museo del Prado, Museo Reina Sofía y Museo Thyssen.',
+        RutaNatural: 'Parque del Retiro, Jardín Botánico y Madrid Río.',
+        RutaGastronomica: 'Mercado de San Miguel, La Latina y sus tradicionales bares de tapas.',
+        RutaComercial: 'Gran Vía, Calle Preciados y Barrio de Salamanca.',
+    }
+ }
