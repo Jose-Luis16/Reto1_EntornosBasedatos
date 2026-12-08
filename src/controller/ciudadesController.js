@@ -1,3 +1,4 @@
+
 import {
     lugares,
     findAllCities,
@@ -93,7 +94,7 @@ const putCity = ((req, res) => {
 const postReservation = ((req, res) => {
     const dias = req.body.dias;
 
-    if (dias <= 0 || dias === undefined) { {
+    if (dias === undefined || dias <= 0) {
         return res.status(400).json({
             error: 'Los dias tienen que ser mayores que cero'
         });
