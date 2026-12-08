@@ -93,7 +93,7 @@ const putCity = ((req, res) => {
 const postReservation = ((req, res) => {
     const dias = req.body.dias;
 
-    if (typeof dias !== 'number' || dias <= 0) {
+    if (dias <= 0 || dias === undefined) { {
         return res.status(400).json({
             error: 'Los dias tienen que ser mayores que cero'
         });
