@@ -318,8 +318,7 @@ const planificacion = {
             },
             {
                 dia: 5,
-                plan: ' Pasa la mañana en Regents Park, dedica la tarde a explorar los puestos ' +
-                    'y canales de Camden Market y celebra la cena de despedida en el propio barrio de Camden.'
+                plan: ' P35'
             }
         ]
     },
@@ -335,7 +334,7 @@ const planificacion = {
                 dia: 2,
                 plan: 'Visita la Isla Djurgården por la mañana para conocer el Museo Vasa y el Museo Nórdico. ' +
                     'Pasa la tarde en el Museo ABBA y paseando por la isla, ' +
-                    'y termina con una cena gourmet en Östermalms Saluhall.\n',
+                    'y termina con una cena gourmet en Östermalms Saluhall.',
             },
             {
                 dia: 3,
@@ -429,3 +428,6 @@ const planificacion = {
         ]
     }
 }
+app.listen(8080, () => {
+    console.log('Iniciando el backend en el puerto 8080');
+});
