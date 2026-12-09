@@ -1,0 +1,22 @@
+{
+    "name": "reto1-guia-de-viajes",
+    "version": "1.0.0",
+    "description": "Proyecto sobre una guia de viajes",
+    "type": "module",
+    "scripts": {
+        "start": "node src/app.js"
+    },
+    "authors": "Juan Antonio Leon Gamiz y Jose Luis Sierra Gomez",
+    "license": "GPL-2.0-only",
+    "dependencies": {
+        "cors": "^2.8.6",
+        "express": "^4.21.1",
+        "knex": "^3.1.0",
+        "sqlite3": "^5.1.7"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.0.0",
+        "eslint": "^9.0.0",
+        "globals": "^15.0.0"
+    }
+}
