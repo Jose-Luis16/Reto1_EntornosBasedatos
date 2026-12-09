@@ -2,7 +2,7 @@
 import express from 'express';
 import cors from 'cors';
 
-import { ciudadesRouter } from './route/ciudades.js';
+import { ciudadesRouter } from './route/ciudadesRoute.js';
 
 const app = express();
 

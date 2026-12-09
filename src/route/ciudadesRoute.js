@@ -1,3 +1,5 @@
+import express from 'express'
+
 const ciudadesRouter = express.Router();
 
 import {
@@ -8,7 +10,7 @@ import {
     putCity,
     postReservation,
     getRoutes
-} from '../controller/ciudades.js';
+} from '../controller/ciudadesController.js';
 
 //Devuelve el listado de las ciudades
 ciudadesRouter.get('/ciudades', getCities);
@@ -17,7 +19,8 @@ ciudadesRouter.get('/ciudades', getCities);
 ciudadesRouter.get('/ciudades/:ciudad', getCity);
 
 //Registra una ciudad nueva
-ciudadesRouter.post('/ciudad', postCity);
+//cambio de '/ciudad' a '/ciudades'
+ciudadesRouter.post('/ciudades', postCity);
 
 //Eliminar una ciudad
 ciudadesRouter.delete('/ciudades/:ciudad', deleteCity);

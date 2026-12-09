@@ -6,7 +6,7 @@ import {
     modifyCity,
     removeCity,
     findRoutes
-} from '../service/ciudades.js';
+} from '../service/ciudadesServiece.js';
 
 //Devuelve el listado de las ciudades
 const getCities = ((req, res) => {
